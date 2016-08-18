@@ -11,7 +11,7 @@ Project Goals:
  
 Gameplay:
 * Simple character creation
-	* Class + Race
+	* (IN-PROGRESS) Class + Race
 * Simple Character Advancement
 	* Level + Loot
 	* Each level should have enough enemy XP for the player to advance a level
@@ -27,7 +27,9 @@ Gameplay:
 	* Defeat boss monster on dungeon level 10
 * Functional GUI
 	* (COMPLETE) HP/MP
-	* (IN-PROGRESS) Dungeon level display
+        * (COMPLETE) Character Name
+        * (COMPLETE) Character Class Display
+	* (COMPLETE) Dungeon level display
 * Navigation
 	* (COMPLETE) Click-to-move navigation
 	* (COMPLETE) WASD stepping
