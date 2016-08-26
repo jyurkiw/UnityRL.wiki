@@ -12,6 +12,7 @@ Project Goals:
 Gameplay:
 * Simple character creation
 	* (IN-PROGRESS) Class + Race
+        * Character Sheet UI
 * Simple Character Advancement
 	* Level + Loot
 	* Each level should have enough enemy XP for the player to advance a level
